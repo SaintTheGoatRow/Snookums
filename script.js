@@ -28,9 +28,9 @@ const SITE_CONFIG = {
   /* Replace src with paths like "photos/1.jpg" once you add real photos */
   photos: [
     { src: "Gallery/pretty.jpg", caption: "My favorite Person", theme: 0 },
-    { src: "Gallery/smile.jpg", caption: "Your favorite smile", theme: 1 },
+    { src: "Gallery/Smile.jpg", caption: "Your favorite smile", theme: 1 },
     { src: "Gallery/SunKissed.jpg", caption: "I'd Never need anybody else", theme: 2 },
-    { src: "Gallery/More_memories_1920x1080.jpg", caption: "Here’s to many more memories", theme: 2 }
+    { src: "Gallery/More_memories_1920x1080.jpg", caption: "Here’s to many more memories", theme: 3 }
   ],
 
   /* Set to "song.mp3" when you place an MP3 file in the same folder */
