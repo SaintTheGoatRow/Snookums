@@ -472,7 +472,7 @@
     <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
   </div>
 
-  <!-- Discreet Customizer Pencil Button -->
+  <!-- Discreet Customizer Pencil Button (hidden by CSS) -->
   <button class="editor-fab" id="editorFab" type="button" aria-label="Customize letter, photos, and music" title="Customize this website">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M12 20h9" />
@@ -543,6 +543,27 @@
     <button id="lightboxClose" type="button" aria-label="Close photo">&times;</button>
     <img id="lightboxImg" src="" alt="" />
     <div id="lightboxCaption"></div>
+  </div>
+
+  <!-- ============================================================
+       NEW YEAR 2027 FIREWORKS OVERLAY (triggers at 00:00:00 only)
+  ============================================================ -->
+  <div id="newYearOverlay" role="dialog" aria-modal="true" aria-label="New Year 2027 Fireworks Celebration">
+    <canvas id="fireworksCanvas"></canvas>
+
+    <div class="ny-stage ny-headline-wrap" id="nyHeadlineWrap">
+      <span class="ny-eyebrow">Welcome To</span>
+      <h2 class="ny-script">Happy New Year</h2>
+      <div class="ny-year">2027</div>
+      <p class="ny-sub" id="nySubText">Still choosing you in every chapter to come.</p>
+      <span class="ny-tap-hint">Tap anywhere in the sky to launch more fireworks</span>
+    </div>
+
+    <div class="ny-controls" id="nyControls">
+      <button type="button" class="ny-ctrl-btn accent" id="nySalvoBtn">Launch More</button>
+      <button type="button" class="ny-ctrl-btn" id="nySfxBtn">Sound: On</button>
+      <button type="button" class="ny-ctrl-btn" id="nyCloseBtn">Back to Letter</button>
+    </div>
   </div>
 
   <!-- Optional custom audio player -->
